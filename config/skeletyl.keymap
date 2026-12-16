@@ -691,11 +691,11 @@
             label = "M_KSC_THE_SPACE";
         };
 
-        m_ksc_ing: m_ksc_ing_space {
+        m_ksc_ing: m_ksc_ing {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp N &kp G &kp SPACE>;
-            label = "M_KSC_ING_SPACE";
+            bindings = <&kp I &kp N &kp G>;
+            label = "M_KSC_ING";
         };
 
         m_ksc_th: m_ksc_th {
@@ -743,14 +743,14 @@
         m_ksc_ould: m_ksc_ould {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp O &kp U &kp L &kp D &kp SPACE>;
+            bindings = <&kp O &kp U &kp L &kp D>;
             label = "M_KSC_OULD";
         };
 
         m_ksc_ight: m_ksc_ight {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp G &kp H &kp T &kp SPACE>;
+            bindings = <&kp I &kp G &kp H &kp T>;
             label = "M_KSC_IGHT";
         };
 
@@ -771,7 +771,7 @@
         m_ksc_tion: m_ksc_tion {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp I &kp O &kp N &kp SPACE>;
+            bindings = <&kp T &kp I &kp O &kp N>;
             label = "M_KSC_TION";
         };
 
@@ -785,7 +785,7 @@
         m_ksc_and: m_ksc_and {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp A &kp N &kp D &kp SPACE>;
+            bindings = <&kp A &kp N &kp D>;
             label = "M_KSC_AND";
         };
 
@@ -848,7 +848,7 @@
         m_ksc_download: m_ksc_download {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp D &kp O &kp W &kp N &kp L &kp O &kp A &kp D &kp SPACE>;
+            bindings = <&kp D &kp O &kp W &kp N &kp L &kp O &kp A &kp D>;
             label = "M_KSC_DOWNLOAD";
         };
 
@@ -857,7 +857,7 @@
             #binding-cells = <0>;
             wait-ms = <40>;
             tap-ms = <40>;
-            bindings = <&kp PT_C_CEDILLA &kp PT_TILDE &kp A &kp O &kp SPACE>;
+            bindings = <&kp PT_C_CEDILLA &kp PT_TILDE &kp A &kp O>;
             label = "M_SKC_CAO";
         };
 
@@ -866,7 +866,7 @@
             #binding-cells = <0>;
             wait-ms = <40>;
             tap-ms = <40>;
-            bindings = <&kp PT_C_CEDILLA &kp PT_TILDE &kp O &kp E &kp S &kp SPACE>;
+            bindings = <&kp PT_C_CEDILLA &kp PT_TILDE &kp O &kp E &kp S>;
             label = "M_KSC_COES";
         };
 
@@ -875,7 +875,7 @@
             #binding-cells = <0>;
             wait-ms = <40>;
             tap-ms = <40>;
-            bindings = <&kp N &kp PT_TILDE &kp A &kp O &kp SPACE>;
+            bindings = <&kp N &kp PT_TILDE &kp A &kp O>;
             label = "M_KSC_NAO";
         };
 
@@ -903,42 +903,42 @@
         m_ksc_you: m_ksc_you {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp Y &kp O &kp U &kp SPACE>;
+            bindings = <&kp Y &kp O &kp U>;
             label = "M_KSC_YOU";
         };
 
         m_ksc_ions: m_ksc_ions {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp O &kp N &kp S &kp SPACE>;
+            bindings = <&kp I &kp O &kp N &kp S>;
             label = "M_KSC_IONS";
         };
 
         m_ksc_ion: m_ksc_ion {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp O &kp N &kp SPACE>;
+            bindings = <&kp I &kp O &kp N>;
             label = "M_KSC_ION";
         };
 
         m_ksc_your: m_ksc_your {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp Y &kp O &kp U &kp R &kp SPACE>;
+            bindings = <&kp Y &kp O &kp U &kp R>;
             label = "M_KSC_YOUR";
         };
 
         m_ksc_then: m_ksc_then {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp H &kp E &kp N &kp SPACE>;
+            bindings = <&kp T &kp H &kp E &kp N>;
             label = "M_KSC_THEN";
         };
 
         m_ksc_than: m_ksc_than {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp H &kp A &kp N &kp SPACE>;
+            bindings = <&kp T &kp H &kp A &kp N>;
             label = "M_KSC_THAN";
         };
 
@@ -947,7 +947,7 @@
             #binding-cells = <0>;
             wait-ms = <40>;
             tap-ms = <40>;
-            bindings = <&kp PT_CARET &kp E &kp N &kp C &kp I &kp A &kp SPACE>;
+            bindings = <&kp PT_CARET &kp E &kp N &kp C &kp I &kp A>;
             label = "M_KSC_ENCIA";
         };
 
@@ -961,7 +961,7 @@
         m_ksc_ings: m_ksc_ings {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp N &kp G &kp S &kp SPACE>;
+            bindings = <&kp I &kp N &kp G &kp S>;
             label = "M_KSC_INGS";
         };
 
@@ -982,14 +982,14 @@
         m_ksc_ck: m_ksc_ck {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp C &kp K &kp SPACE>;
+            bindings = <&kp C &kp K>;
             label = "M_KSC_CK";
         };
 
         m_ksc_less: m_ksc_less {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp L &kp E &kp S &kp S &kp SPACE>;
+            bindings = <&kp L &kp E &kp S &kp S>;
             label = "M_KSC_LESS";
         };
 
@@ -1003,7 +1003,7 @@
         m_ksc_ng: m_ksc_ng {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp N &kp G &kp SPACE>;
+            bindings = <&kp N &kp G>;
             label = "M_KSC_NG";
         };
 
@@ -1038,42 +1038,42 @@
         m_ksc_tions: m_ksc_tions {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp I &kp O &kp N &kp S &kp SPACE>;
+            bindings = <&kp T &kp I &kp O &kp N &kp S>;
             label = "M_KSC_TIONS";
         };
 
         m_ksc_thing: m_ksc_thing {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp H &kp I &kp N &kp G &kp SPACE>;
+            bindings = <&kp T &kp H &kp I &kp N &kp G>;
             label = "M_KSC_THING";
         };
 
         m_ksc_things: m_ksc_things {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp H &kp I &kp N &kp G &kp S &kp SPACE>;
+            bindings = <&kp T &kp H &kp I &kp N &kp G &kp S>;
             label = "M_KSC_THINGS";
         };
 
         m_ksc_tive: m_ksc_tive {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp I &kp V &kp E &kp SPACE>;
+            bindings = <&kp T &kp I &kp V &kp E>;
             label = "M_KSC_TIVE";
         };
 
         m_ksc_tives: m_ksc_tives {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp I &kp V &kp E &kp S &kp SPACE>;
+            bindings = <&kp T &kp I &kp V &kp E &kp S>;
             label = "M_KSC_TIVES";
         };
 
         m_ksc_ssive: m_ksc_sive {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp S &kp S &kp I &kp V &kp E &kp SPACE>;
+            bindings = <&kp S &kp S &kp I &kp V &kp E>;
             label = "M_KSC_SIVE";
         };
 
@@ -1185,28 +1185,28 @@
         m_ksc_inho: m_ksc_inho {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp N &kp H &kp O &kp SPACE>;
+            bindings = <&kp I &kp N &kp H &kp O>;
             label = "M_KSC_INHO";
         };
 
         m_ksc_inhos: m_ksc_inhos {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp N &kp H &kp O &kp S &kp SPACE>;
+            bindings = <&kp I &kp N &kp H &kp O &kp S>;
             label = "M_KSC_INHOS";
         };
 
         m_ksc_inha: m_ksc_inha {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp N &kp H &kp A &kp SPACE>;
+            bindings = <&kp I &kp N &kp H &kp A>;
             label = "M_KSC_INHA";
         };
 
         m_ksc_inhas: m_ksc_inhas {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp N &kp H &kp A &kp S &kp SPACE>;
+            bindings = <&kp I &kp N &kp H &kp A &kp S>;
             label = "M_KSC_INHAS";
         };
     };
