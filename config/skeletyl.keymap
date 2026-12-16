@@ -848,21 +848,27 @@
         m_skc_cao: m_skc_cao {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp PT_C_CEDILLA &kp A &kp O &kp SPACE>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_C_CEDILLA &kp PT_TILDE &kp A &kp O &kp SPACE>;
             label = "M_SKC_CAO";
         };
 
         m_ksc_coes: m_ksc_coes {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp PT_C_CEDILLA &kp O &kp E &kp S &kp SPACE>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_C_CEDILLA &kp PT_TILDE &kp O &kp E &kp S &kp SPACE>;
             label = "M_KSC_COES";
         };
 
         m_ksc_nao: m_ksc_nao {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp N &kp A &kp O &kp SPACE>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp N &kp PT_TILDE &kp A &kp O &kp SPACE>;
             label = "M_KSC_NAO";
         };
 
@@ -932,7 +938,9 @@
         m_ksc_encia: m_ksc_encia {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp E &kp N &kp C &kp I &kp A &kp SPACE>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_CARET &kp E &kp N &kp C &kp I &kp A &kp SPACE>;
             label = "M_KSC_ENCIA";
         };
 
