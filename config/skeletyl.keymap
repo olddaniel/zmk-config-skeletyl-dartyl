@@ -420,36 +420,43 @@
         ksc_ion {
             bindings = <&m_ksc_ion>;
             key-positions = <11 2 18>;
+            layers = <0>;
         };
 
         ksc_ions {
             bindings = <&m_ksc_ions>;
             key-positions = <11 2 18 19>;
+            layers = <0>;
         };
 
         ksc_your {
             bindings = <&m_ksc_your>;
             key-positions = <2 1 3 26>;
+            layers = <0>;
         };
 
         ksc_then {
             bindings = <&m_ksc_then>;
             key-positions = <17 16 12 19>;
+            layers = <0>;
         };
 
         ksc_than {
             bindings = <&m_ksc_than>;
             key-positions = <17 16 19 13>;
+            layers = <0>;
         };
 
         ksc_encia {
             bindings = <&m_ksc_encia>;
             key-positions = <19 13 10 11 12>;
+            layers = <0>;
         };
 
         ksc_nt {
             bindings = <&m_ksc_nt>;
             key-positions = <19 17>;
+            layers = <0>;
         };
 
         ksc_ings {
