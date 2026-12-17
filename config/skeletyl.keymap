@@ -7,6 +7,10 @@
     quick-release;
 };
 
+&caps_word {
+    continue-list = <UNDERSCORE BACKSPACE DELETE LEFT_BRACKET APOSTROPHE SEMICOLON>;
+};
+
 / {
     behaviors {
         hm: homerow_mods {
@@ -180,6 +184,292 @@
             bindings = <&kp KP_NUMBER_0>, <&kp KP_DOT>;
 
             #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        // Accent layers: hold Tab (Math) + hold an accent key, then tap the letter.
+        // Each accented key checks Shift so capitals send an unshifted dead key.
+        acc: accent_hold {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            bindings = <&mo>, <&kp>;
+        };
+
+        m_o_acute_lo: m_o_acute_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp O>;
+        };
+
+        m_o_acute_up: m_o_acute_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp LS(O)>;
+        };
+
+        o_acute: o_acute {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_o_acute_lo>, <&m_o_acute_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_u_acute_lo: m_u_acute_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp U>;
+        };
+
+        m_u_acute_up: m_u_acute_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp LS(U)>;
+        };
+
+        u_acute: u_acute {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_u_acute_lo>, <&m_u_acute_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_i_acute_lo: m_i_acute_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp I>;
+        };
+
+        m_i_acute_up: m_i_acute_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp LS(I)>;
+        };
+
+        i_acute: i_acute {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_i_acute_lo>, <&m_i_acute_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_e_acute_lo: m_e_acute_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp E>;
+        };
+
+        m_e_acute_up: m_e_acute_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp LS(E)>;
+        };
+
+        e_acute: e_acute {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_e_acute_lo>, <&m_e_acute_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_a_acute_lo: m_a_acute_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp A>;
+        };
+
+        m_a_acute_up: m_a_acute_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_ACUTE &kp LS(A)>;
+        };
+
+        a_acute: a_acute {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_a_acute_lo>, <&m_a_acute_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_o_tilde_lo: m_o_tilde_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_TILDE &kp O>;
+        };
+
+        m_o_tilde_up: m_o_tilde_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_TILDE &kp LS(O)>;
+        };
+
+        o_tilde: o_tilde {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_o_tilde_lo>, <&m_o_tilde_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_a_tilde_lo: m_a_tilde_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_TILDE &kp A>;
+        };
+
+        m_a_tilde_up: m_a_tilde_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_TILDE &kp LS(A)>;
+        };
+
+        a_tilde: a_tilde {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_a_tilde_lo>, <&m_a_tilde_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_n_tilde_lo: m_n_tilde_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_TILDE &kp N>;
+        };
+
+        m_n_tilde_up: m_n_tilde_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_TILDE &kp LS(N)>;
+        };
+
+        n_tilde: n_tilde {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_n_tilde_lo>, <&m_n_tilde_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_o_circ_lo: m_o_circ_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_CARET &kp O>;
+        };
+
+        m_o_circ_up: m_o_circ_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_CARET &kp LS(O)>;
+        };
+
+        o_circ: o_circ {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_o_circ_lo>, <&m_o_circ_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_e_circ_lo: m_e_circ_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_CARET &kp E>;
+        };
+
+        m_e_circ_up: m_e_circ_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_CARET &kp LS(E)>;
+        };
+
+        e_circ: e_circ {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_e_circ_lo>, <&m_e_circ_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_a_circ_lo: m_a_circ_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_CARET &kp A>;
+        };
+
+        m_a_circ_up: m_a_circ_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_CARET &kp LS(A)>;
+        };
+
+        a_circ: a_circ {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_a_circ_lo>, <&m_a_circ_up>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        m_a_grave_lo: m_a_grave_lo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_GRAVE &kp A>;
+        };
+
+        m_a_grave_up: m_a_grave_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings = <&kp PT_GRAVE &kp LS(A)>;
+        };
+
+        a_grave: a_grave {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&m_a_grave_lo>, <&m_a_grave_up>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
     };
@@ -1236,10 +1526,46 @@
 
         Math {
             bindings = <
-&kp PT_LEFT_BRACKET     &kp PT_RIGHT_BRACKET   &kp PT_LEFT_PARENTHESIS    &kp PT_RIGHT_PARENTHESIS  &kp PT_EXCL         &trans     &kp PT_ACUTE  &kp PT_TILDE  &kp PT_CARET  &kp PT_GRAVE
+&kp PT_LEFT_BRACKET     &kp PT_RIGHT_BRACKET   &kp PT_LEFT_PARENTHESIS    &kp PT_RIGHT_PARENTHESIS  &kp PT_EXCL         &trans     &acc 3 PT_ACUTE  &acc 4 PT_TILDE  &acc 5 PT_CARET  &acc 6 PT_GRAVE
 &hm LEFT_SHIFT PT_PLUS  &hm LEFT_ALT PT_MINUS  &hm LEFT_COMMAND PT_EQUAL  &hm LEFT_CONTROL PT_STAR  &slash_comma        &zero_dot  &kp KP_N1     &kp KP_N2     &kp KP_N3     &kp KP_N4
 &kp PT_LEFT_BRACE       &kp PT_RIGHT_BRACE     &kp PT_LESS_THAN           &kp PT_GREATER_THAN       &kp PT_BACKSLASH    &kp KP_N5  &kp KP_N6     &kp KP_N7     &kp KP_N8     &kp KP_N9
                                                &trans                     &trans                    &trans              &trans     &trans        &trans
+            >;
+        };
+
+        Acute {
+            bindings = <
+&none     &none     &o_acute  &u_acute  &none     &trans    &trans    &trans    &trans    &trans
+&none     &i_acute  &e_acute  &a_acute  &none     &none     &none     &none     &none     &none
+&none     &none     &none     &none     &none     &none     &none     &none     &none     &none
+                    &trans    &trans    &trans    &trans    &trans    &trans
+            >;
+        };
+
+        Tilde {
+            bindings = <
+&none     &none     &o_tilde  &none     &none     &trans    &trans    &trans    &trans    &trans
+&none     &none     &none     &a_tilde  &none     &none     &none     &none     &none     &n_tilde
+&none     &none     &none     &none     &none     &none     &none     &none     &none     &none
+                    &trans    &trans    &trans    &trans    &trans    &trans
+            >;
+        };
+
+        Circumflex {
+            bindings = <
+&none    &none    &o_circ  &none    &none    &trans   &trans   &trans   &trans   &trans
+&none    &none    &e_circ  &a_circ  &none    &none    &none    &none    &none    &none
+&none    &none    &none    &none    &none    &none    &none    &none    &none    &none
+                  &trans   &trans   &trans   &trans   &trans   &trans
+            >;
+        };
+
+        Grave {
+            bindings = <
+&none     &none     &none     &none     &none     &trans    &trans    &trans    &trans    &trans
+&none     &none     &none     &a_grave  &none     &none     &none     &none     &none     &none
+&none     &none     &none     &none     &none     &none     &none     &none     &none     &none
+                    &trans    &trans    &trans    &trans    &trans    &trans
             >;
         };
     };
