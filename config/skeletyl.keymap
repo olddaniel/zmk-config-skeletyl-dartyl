@@ -472,6 +472,49 @@
             bindings = <&m_a_grave_lo>, <&m_a_grave_up>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
+
+        // Mouse layer (Mouseless). Hold-taps: hold acts while the final grid key is pressed.
+        mh: mouse_hold_tap {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <200>;
+            bindings = <&kp>, <&kp>;
+        };
+
+        mh_click: mouse_hold_click {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <200>;
+            bindings = <&kp>, <&m_click_exit>;
+        };
+
+        mouse_summon: mouse_summon {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            bindings = <&kp>, <&m_mouse_on>;
+        };
+
+        m_mouse_on: m_mouse_on {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp F13 &to 7>;
+        };
+
+        m_mouse_off: m_mouse_off {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp ESC &to 0>;
+        };
+
+        m_click_exit: m_click_exit {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp SPACE &to 0>;
+        };
     };
 
     conditional_layers { compatible = "zmk,conditional-layers"; };
@@ -1509,7 +1552,7 @@
 &B_Ampersand                     &kp Y           &o_masculine_ordinal  &U_underscore                &Apost_Pipe    &question_at  &kp L            &kp D     &kp W      &kp J
 &shift_C_Cecedilha LEFT_SHIFT 0  &hm LEFT_ALT I  &hm LEFT_COMMAND E    &control_A_feminine_ordinal  &comma_semi    &dot_colon    &H_hashtag       &kp T     &S_dollar  &kp N
 &kp V                            &kp X           &kp G                 &kp K                        &kp Z          &kp Q         &kp R            &kp M     &kp F      &P_percentage
-                                                 &backspace_delete     &lt 1 SPACE                  &lt 2 TAB      &kp ENTER     &ultimate_shift  &kp RGUI
+                                                 &backspace_delete     &lt 1 SPACE                  &lt 2 TAB      &kp ENTER     &ultimate_shift  &mouse_summon RGUI 0
             >;
 
             label = "BASE";
@@ -1566,6 +1609,15 @@
 &none     &none     &none     &a_grave  &none     &none     &none     &none     &none     &none
 &none     &none     &none     &none     &none     &none     &none     &none     &none     &none
                     &trans    &trans    &trans    &trans    &trans    &trans
+            >;
+        };
+
+        Mouse {
+            bindings = <
+&kp B  &kp Y  &kp O  &kp U  &none  &none  &kp L  &kp D  &kp W  &kp J
+&kp C  &kp I  &kp E  &kp A  &none  &none  &kp H  &kp T  &kp S  &kp N
+&kp V  &kp X  &kp G  &kp K  &none  &none  &kp R  &kp M  &kp F  &kp P
+              &mh LALT BSPC  &mh_click F18 0  &mh LCMD F17  &kp LSHIFT  &mh F16 F19  &m_mouse_off
             >;
         };
     };
